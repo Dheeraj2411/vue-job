@@ -1,0 +1,144 @@
+{
+  "jobs": [
+    {
+      "title": "Senior Vue Developer Djha",
+      "type": "Full-Time",
+      "location": "Boston, MA",
+      "salary": "$70K - $80K",
+      "description": "We are seeking a talented Front-End Developer to join our team in Boston, MA. The ideal candidate will have strong skills in HTML, CSS, and JavaScript, with experience working with modern JavaScript frameworks such as Vue or Angular.",
+      "company": {
+        "name": "NewTek Solutions",
+        "description": "NewTek Solutions is a leading technology company specializing in web development and digital solutions. We pride ourselves on delivering high-quality products and services to our clients while fostering a collaborative and innovative work environment.",
+        "contactEmail": "contact@teksolutions.com",
+        "contactPhone": "7345737687"
+      },
+      "id": "1"
+    },
+    {
+      "id": "5",
+      "title": "Full Stack Vue Developer",
+      "type": "Full-Time",
+      "description": "Exciting opportunity for a Full-Time Front-End Developer in bustling Atlanta, GA. We are seeking a talented individual with a passion for building elegant and scalable web applications. Join our team and make an impact!",
+      "location": "Atlanta, GA",
+      "salary": "$90K - $100K",
+      "company": {
+        "name": "Browning Technologies",
+        "description": "Browning Technologies is a rapidly growing technology company specializing in e-commerce solutions. We offer a dynamic and collaborative work environment where employees are encouraged to think creatively and innovate.",
+        "contactEmail": "contact@consecteturadipisicing.com",
+        "contactPhone": "555-555-5555"
+      }
+    },
+    {
+      "title": "Vue Native Developer",
+      "type": "Full-Time",
+      "location": "Portland, OR",
+      "salary": "$50K - $60K",
+      "description": "Join our team as a Front-End Developer in beautiful Portland, OR. We are looking for a skilled and enthusiastic individual to help us create innovative web solutions. Competitive salary and great benefits package available.",
+      "company": {
+        "name": "Port Solutions INC",
+        "description": "Port Solutions is a leading technology company specializing in software development and digital marketing. We are committed to providing our clients with cutting-edge solutions and our employees with a supportive and rewarding work environment.",
+        "contactEmail": "contact@ipsumlorem.com",
+        "contactPhone": "02022222222"
+      },
+      "id": "6"
+    },
+    {
+      "id": "5c48",
+      "title": "Ila Golden",
+      "type": "Internship",
+      "location": "Et asperiores necess",
+      "salary": "$150K - $175K",
+      "description": "Tenetur aliquip cons",
+      "company": {
+        "name": "Cooley Alvarez Traders",
+        "description": "Distinctio Aliqua ",
+        "contactEmail": "junerel@mailinator.com",
+        "contactPhone": "+1 (334) 517-6858"
+      }
+    },
+    {
+      "id": "80d0",
+      "title": "Ila Golden",
+      "type": "Internship",
+      "location": "Et asperiores necess",
+      "salary": "$150K - $175K",
+      "description": "Tenetur aliquip cons",
+      "company": {
+        "name": "Cooley Alvarez Traders",
+        "description": "Distinctio Aliqua ",
+        "contactEmail": "junerel@mailinator.com",
+        "contactPhone": "+1 (334) 517-6858"
+      }
+    },
+    {
+      "id": "2120",
+      "title": "Audrey Atkinson",
+      "type": "Internship",
+      "location": "Eaque ipsum aliqua ",
+      "salary": "Under $50K",
+      "description": "Sed pariatur Est r",
+      "company": {
+        "name": "Griffith Johns Traders",
+        "description": "Aliquid adipisicing ",
+        "contactEmail": "hyrom@mailinator.com",
+        "contactPhone": "+1 (322) 882-1955"
+      }
+    },
+    {
+      "id": "f83d",
+      "title": "Cheryl Glover",
+      "type": "Part-Time",
+      "location": "Distinctio Minim te",
+      "salary": "$125K - $150K",
+      "description": "Eius est minus offic",
+      "company": {
+        "name": "Vargas Warren Inc",
+        "description": "Aliqua Qui veritati",
+        "contactEmail": "siwymyseme@mailinator.com",
+        "contactPhone": "+1 (386) 737-3033"
+      }
+    },
+    {
+      "id": "9330",
+      "title": "Xantha Woodward",
+      "type": "Remote",
+      "location": "Aut sit commodi reru",
+      "salary": "$125K - $150K",
+      "description": "Ut corporis incidunt",
+      "company": {
+        "name": "Donaldson Harrington Trading",
+        "description": "Quis eum temporibus ",
+        "contactEmail": "jekywo@mailinator.com",
+        "contactPhone": "+1 (445) 141-2664"
+      }
+    },
+    {
+      "id": "4bed",
+      "title": "Dakota Baxter",
+      "type": "Remote",
+      "location": "Minim deserunt illo ",
+      "salary": "$100K - $125K",
+      "description": "Voluptate sunt quis ",
+      "company": {
+        "name": "Waller and Knowles Co",
+        "description": "Saepe modi laboris v",
+        "contactEmail": "kekym@mailinator.com",
+        "contactPhone": "+1 (325) 246-5413"
+      }
+    },
+    {
+      "id": "89c9",
+      "title": "Lacy Pena",
+      "type": "Internship",
+      "location": "Quia perferendis ex ",
+      "salary": "$70K - $80K",
+      "description": "Necessitatibus eiusm",
+      "company": {
+        "name": "Manning and Vinson Inc",
+        "description": "Fugiat exercitatione",
+        "contactEmail": "buxo@mailinator.com",
+        "contactPhone": "+1 (483) 132-2632"
+      }
+    }
+  ]
+}
